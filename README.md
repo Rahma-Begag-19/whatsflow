@@ -1,0 +1,2 @@
+# whatsflow
+Odoo WhatsApp integration
